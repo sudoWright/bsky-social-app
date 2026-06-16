@@ -207,7 +207,7 @@
   },
   "devDependencies": {
     "@atproto/dev-env": "^0.3.67",
-    "@babel/core": "^7.26.0",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.26.0",
     "@babel/runtime": "^7.26.0",
     "@did-plc/server": "^0.0.1",
